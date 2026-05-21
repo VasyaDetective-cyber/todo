@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "title": "зламати мта",
+    "done": true,
+    "created": "07.05.2026 16:28",
+    "deadline": null,
+    "completed_at": "07.05.2026 16:28"
+  },
+  {
+    "id": 3,
+    "title": "купити мустанг",
+    "done": false,
+    "created": "07.05.2026 16:41",
+    "deadline": "12.12.2027 12:00"
+  },
+  {
+    "id": 4,
+    "title": "купити пиво",
+    "done": false,
+    "created": "07.05.2026 17:04",
+    "deadline": null,
+    "priority": "Високий"
+  },
+  {
+    "id": 5,
+    "title": "здати пайтон на сотку",
+    "done": false,
+    "created": "08.05.2026 09:16",
+    "deadline": "30.05.2026 15:00",
+    "priority": "Високий"
+  }
+]
